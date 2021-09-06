@@ -1,4 +1,4 @@
-There are 2 ways to run NumberCrunch.\
+There are 2 ways to run NumberCrunch.
 # 1 - Running the Source Code
 To run the source code, install Python. Now execute numbercrunch.py!
 # 2 - Compiling
